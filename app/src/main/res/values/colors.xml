@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_app">#FF101418</color>
+    <color name="bg_display">#FF101418</color>
+    <color name="bg_number">#FF1F242B</color>
+    <color name="bg_number_pressed">#FF2C333B</color>
+    <color name="bg_op">#FF2A2F36</color>
+    <color name="bg_op_pressed">#FF3A4049</color>
+    <color name="bg_equals">#FF4285F4</color>
+    <color name="bg_equals_pressed">#FF5A95F7</color>
+    <color name="bg_function">#FF1F242B</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_op">#FF4285F4</color>
+</resources>

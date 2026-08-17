@@ -1,0 +1,51 @@
+<resources>
+    <style name="Widget.Calculadora.Num" parent="Widget.Material3.Button">
+        <item name="android:layout_margin">6dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">26sp</item>
+        <item name="backgroundTint">@color/bg_number</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:minWidth">0dp</item>
+    </style>
+
+    <style name="Widget.Calculadora.Op" parent="Widget.Material3.Button">
+        <item name="android:layout_margin">6dp</item>
+        <item name="android:textColor">@color/text_op</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="backgroundTint">@color/bg_op</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:minWidth">0dp</item>
+    </style>
+
+    <style name="Widget.Calculadora.Func" parent="Widget.Material3.Button">
+        <item name="android:layout_margin">6dp</item>
+        <item name="android:textColor">@color/text_op</item>
+        <item name="android:textSize">22sp</item>
+        <item name="backgroundTint">@color/bg_function</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:minWidth">0dp</item>
+    </style>
+
+    <style name="Widget.Calculadora.Equals" parent="Widget.Material3.Button">
+        <item name="android:layout_margin">6dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="backgroundTint">@color/bg_equals</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:minWidth">0dp</item>
+    </style>
+</resources>
