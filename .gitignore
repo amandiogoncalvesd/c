@@ -1,0 +1,11 @@
+# Built artifacts
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+captures/
+.cxx/
+
+# Gradle / Android
+gradle-wrapper.jar.sha256
